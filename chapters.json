@@ -1,0 +1,74 @@
+[
+  {
+    "title": "1. Why model checking?",
+    "file": "chapters/ch-01.md"
+  },
+  {
+    "title": "2. Modeling systems",
+    "file": "chapters/ch-02.md"
+  },
+  {
+    "title": "3. Temporal logics",
+    "file": "chapters/ch-03.md"
+  },
+  {
+    "title": "4. Computing temporal verdicts",
+    "file": "chapters/ch-04.md"
+  },
+  {
+    "title": "5. Binary decision diagrams",
+    "file": "chapters/ch-05.md"
+  },
+  {
+    "title": "6. Symbolic model checking",
+    "file": "chapters/ch-06.md"
+  },
+  {
+    "title": "7. The modal μ-calculus",
+    "file": "chapters/ch-07.md"
+  },
+  {
+    "title": "8. Working with a model checker",
+    "file": "chapters/ch-08.md"
+  },
+  {
+    "title": "9. Automata and model checking",
+    "file": "chapters/ch-09.md"
+  },
+  {
+    "title": "10. Partial-order reduction",
+    "file": "chapters/ch-10.md"
+  },
+  {
+    "title": "11. Relations between structures",
+    "file": "chapters/ch-11.md"
+  },
+  {
+    "title": "12. Compositional reasoning",
+    "file": "chapters/ch-12.md"
+  },
+  {
+    "title": "13. Abstraction",
+    "file": "chapters/ch-13.md"
+  },
+  {
+    "title": "14. Symmetry reduction",
+    "file": "chapters/ch-14.md"
+  },
+  {
+    "title": "15. Families of finite machines",
+    "file": "chapters/ch-15.md"
+  },
+  {
+    "title": "16. Discrete time and quantitative analysis",
+    "file": "chapters/ch-16.md"
+  },
+  {
+    "title": "17. Continuous time",
+    "file": "chapters/ch-17.md"
+  },
+  {
+    "title": "18. Conclusion",
+    "file": "chapters/ch-18.md"
+  }
+]
